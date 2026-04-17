@@ -2,6 +2,12 @@
 
 Projeto de lista de tarefas desenvolvido para praticar JavaScript, manipulação do DOM e armazenamento de dados no navegador com LocalStorage.
 
+## Preview
+
+![Preview do Projeto](preview.png)
+
+
+
 ## Funcionalidades
 
 * Adicionar tarefas
